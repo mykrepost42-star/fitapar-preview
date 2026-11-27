@@ -25,16 +25,12 @@
 .owner-extras ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 28px}
 .owner-extras li{border-top:1px solid var(--line);padding:14px 0}
 .owner-extras li p{margin:8px 0 0}
-.owner-contact{background:#e8ede5;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.22fr);gap:clamp(20px,5vw,72px);padding:clamp(20px,5vw,68px);margin-block:40px}
-.owner-contact h2{margin-top:10px}
-.owner-contact .brief-form{padding:0}
-.owner-contact .actions{gap:12px}
 .owner-portfolio{margin-top:20px}
 .owner-portfolio>summary{cursor:pointer;padding:18px 0;color:var(--pine);min-height:44px;font-weight:650}
 @media(max-width:1180px){
   .nav-group-links{position:static;box-shadow:none;padding-inline:12px;border-block:0;background:transparent}
 }
 @media(max-width:760px){
-  .owner-directions,.owner-tool-grid,.owner-extras ul,.owner-contact{grid-template-columns:1fr}
+  .owner-directions,.owner-tool-grid,.owner-extras ul{grid-template-columns:1fr}
   .owner-flow--steps{grid-template-columns:1fr;gap:0}
 }
